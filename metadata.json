@@ -1,0 +1,7 @@
+{
+  "name": "Still Plumbing Pasadena - Lead Gen Pro",
+  "description": "A high-conversion, mobile-first one-page website for Still Plumbing in Pasadena, TX, optimized for local SEO and phone call leads.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
